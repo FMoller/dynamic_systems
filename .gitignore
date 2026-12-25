@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 biological/bier-minimal-glycolysis-model/.Rhistory
+biological/bier-minimal-glycolysis-model/readme.html
