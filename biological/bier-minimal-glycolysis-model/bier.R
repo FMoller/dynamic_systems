@@ -17,4 +17,8 @@ times <- seq(0, 2000, by = 0.01)
 
 out <- ode(y = state, times = times, func = bier_minimal, parms = params, method = "lsoda")
 
-plot(out)
+#plot(out)
+matplot(out[, 1], out[, -1], type = "l", lty = 1, col = c("blue", "red"),
+        xlab = "time", ylab = "Value")
+
+legend("topright", legend = colnames(out)[-1], col = c("blue", "red"), lty = 1)
